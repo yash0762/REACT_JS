@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+
+html, body {
+  background-color: black;
+  height: 100%;
+  width: 100%;
+}
+
+.Card{
+    width: 300px;
+    border: 3px solid white;
+    border-radius: 15px;
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+
+}
+
+.parent{
+  padding: 20px;
+  display: flex;
+  /* justify-content: center; */
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.Card p{
+  align-items: center;
+  justify-content: center;
+  margin: 5px;
+}
+
+.Card button{
+  border-radius: 5px;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid white;
+  color: black;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Card button:hover{
+  color: rgb(53, 66, 77);
+  background-color: rgb(123, 117, 117);
+}
+
+#nature{
+  height: 140px;
+  width: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+

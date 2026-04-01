@@ -1,0 +1,18 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+.card{
+  margin: 25px;
+  padding: 10px;
+  background-color: rgb(226, 71, 151);
+  border-radius: 10px;
+}
+
+.Nav{
+  margin: 20px;
+  padding: 20px;
+  background-color: aqua;
+}

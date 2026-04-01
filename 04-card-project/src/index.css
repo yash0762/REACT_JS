@@ -1,0 +1,122 @@
+@font-face {
+  font-family: 'AmazonEmber';
+  src: url(C:\Users\yashm\ALL_WORK\Amazon-Ember.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'AmazonEmber', sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+.parent{
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card{
+  height: 300px;
+  width: 275px;
+  background-color: white;
+  border-radius: 30px;
+  margin: 50px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card .top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top img{
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+  border: 2px solid #dadada;
+  padding: 2px;
+}
+
+.top button{
+  display: flex;
+  align-items: center;
+  border: 1px solid #dadada;
+  padding: 3px 6px;
+  font-size: 13px;
+  border-radius: 6px;
+  gap: 3px;
+  background-color: transparent;
+  color: #b1b1b1;
+}
+
+
+
+
+.bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #b1b1b1;
+  padding-top: 15px;
+}
+
+.bottom button{
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.bottom p{
+  font-size: 10px;
+  font-weight: 400;
+  color: #8b8b8b;
+  margin-top: 3px;
+}
+
+.center h3{
+  font-size: 18px;
+  font-weight: 540;
+  margin-top: 20px;
+}
+
+.center h2{
+  align-items: center;
+  font-weight: 570;
+  font-size: 22px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+}
+
+.center span{
+  font-size: 10px;
+  font-weight: 400;
+  color: #8b8b8b;
+}
+
+.center .Sp{
+  display: flex;
+  gap: 5px;
+}
+
+.center .Sp h4{
+  background-color: #dadada;
+  font-weight: 400;
+  font-size: 13px;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
