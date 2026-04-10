@@ -1,0 +1,16 @@
+ -----Hooks------
+
+ 1. UseEffect -- Truck & cycle Example => On the road truck covers whole road so so cycle moving to footpark without effecting the truck cycle and truck still drives on same route wihtout effcting eachother
+
+ 2. UseState-- if we want to change variable in our website so we cant change it directly we need to go to react and tell it to change the variable for us and it changes and output goes to react after changes it shows us how it worked -----{It is use to simple change}
+
+ 3.UseRef - it changes varible directly like query selector
+            Directly intrect with website-but for that we use react to do that, with Use ref we get refrence in react and then change it4
+
+4. UseContex -itss like Use state but global changes
+5. UseReduce -- its also like UseState but complex global cahneges
+
+6. UseMemo &  UseCallback  -- Optimization & Unnecessory renders resolve 
+
+
+09-Hooks.png
